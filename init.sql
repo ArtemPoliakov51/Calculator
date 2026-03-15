@@ -8,4 +8,6 @@ CREATE TABLE IF NOT EXISTS calc_results (
                                             sum_result DOUBLE NOT NULL,
                                             product_result DOUBLE NOT NULL,
                                             created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+                                            subtract_result DOUBLE NOT NULL,
+                                            division_result DOUBLE NOT NULL,
 );
